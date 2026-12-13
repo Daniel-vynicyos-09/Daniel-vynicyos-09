@@ -1,4 +1,3 @@
-
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
@@ -12,7 +11,7 @@
 
 <img src="https://img.shields.io/badge/Status-Aberto%20a%20oportunidades-22c55e?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Par%C3%A1%2C%20Brasil-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-EETEPA%20Orixmin%C3%A1-6366f1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-EETEPA%20Oriximin%C3%A1-6366f1?style=for-the-badge" />
 
 <br/><br/>
 
@@ -72,6 +71,24 @@ Sou formado como **Técnico em Informática** e desenvolvo projetos que vão do 
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,py&theme=dark" />
 </p>
+
+<!-- ============================================================
+     👇👇👇  COLOQUE O VÍDEO AQUI  👇👇👇
+
+     1) Edite este arquivo no GitHub (ícone do lápis)
+     2) Arraste o 360_horizontal_small.webm para o editor
+     3) Copie a URL gerada (https://github.com/user-attachments/assets/...)
+     4) Cole no lugar de COLE-A-URL-DO-VIDEO-AQUI abaixo
+     5) Se quiser mudar o tamanho, altere o width (300, 400, 500...)
+     ============================================================ -->
+
+<div align="center">
+  <video src="COLE-A-URL-DO-VIDEO-AQUI" width="400" controls muted loop></video>
+  <br/>
+  <sub>Placa Arduino em 360°</sub>
+</div>
+
+<!-- ============================================================ -->
 
 ### 🧰 Ferramentas
 <p>
@@ -155,4 +172,4 @@ Sou formado como **Técnico em Informática** e desenvolvo projetos que vão do 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
-</div>
+</div><img width="409" height="360" alt="360-horizontal-small-unscreen" src="https://github.com/user-attachments/assets/9fe232b4-eb8c-4151-9696-d521b5bd7767" />
